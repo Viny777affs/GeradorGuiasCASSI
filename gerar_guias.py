@@ -78,17 +78,16 @@ CONFIG_PADRAO = {
 # Código conhecido -> descrição padronizada exibida na guia.
 # Não há inferência de especialidade por palavras-chave.
 DESCRICOES =  {
-    "81020015": "Sessão de Musicoterapia",
-    "81020023": "Sessão de Terapia Ocupacional",
-    "81020040": "Sessão de Psicopedagogia",
-    "81040024": "Sessão de Fonoaudiologia",
-    "81020016": "Psicoterapia pelo o método ABA",
-    "81030037": "Sessão de psicoterapia",
-    "81050097": "Paralisia Cerebral Motora",
-    "81030010": "Sessão de Psicomotricidade",
-    "81040016": "Fonoaudiologia",
-    "81050143": "Rertado do desenvolvimento psico-motor",
-    
+    "81020015": "MUSICOTERAPIA",
+    "81020023": "TERAPIA OCUPACIONAL",
+    "81020040": "PSICOPEDAGOGIA",
+    "81040024": "TERAPIA FONOAUDIOLOGICA",
+    "81020016": "PSICOTERAPIA PELO METODO ABA",
+    "81030037": "PSICOTERAPIA INDIVIDUAL",
+    "81050097": "PARALISIA CEREBRAL MOTORA",
+    "81030010": "PSICOMOTRICIDADE",
+    "81040016": "FONOAUDIOLOGIA",
+    "81050143": "RETARDO DO DESENVOLVIMENTO PSICO-MOTOR",
         }
 
 # Caminhos de recursos (somente leitura) e dados persistentes (graváveis).
