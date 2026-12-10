@@ -77,7 +77,7 @@ CONFIG_PADRAO = {
 
 # Código conhecido -> descrição padronizada exibida na guia.
 # Não há inferência de especialidade por palavras-chave.
-DESCRICOES = {
+DESCRICOES =  {
     "81020015": "Sessão de Musicoterapia",
     "81020023": "Sessão de Terapia Ocupacional",
     "81020040": "Sessão de Psicopedagogia",
@@ -86,7 +86,10 @@ DESCRICOES = {
     "81030037": "Sessão de psicoterapia",
     "81050097": "Paralisia Cerebral Motora",
     "81030010": "Sessão de Psicomotricidade",
-}
+    "81040016": "Fonoaudiologia",
+    "81050143": "Rertado do desenvolvimento psico-motor",
+    
+        }
 
 # Caminhos de recursos (somente leitura) e dados persistentes (graváveis).
 if getattr(sys, "frozen", False):
